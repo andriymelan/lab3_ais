@@ -1,0 +1,18 @@
+section,model,setting,params,val_loss,val_loss_per_char,best_iter,train_minutes,accuracy,f1,sec_per_example
+3_minigpt,minigpt_v1,"VOCAB_SIZE=16000, CONTEXT_LEN=64, N_LAYERS=4, MAX_ITERS=8000",4912000.0,5.46840763092041,1.4928127102133892,7999.0,6.9626987934112545,,,
+3_minigpt,minigpt_v2,"VOCAB_SIZE=4000, CONTEXT_LEN=64, N_LAYERS=4, MAX_ITERS=8000",1828000.0,4.508185386657715,1.5976105421495572,7999.0,5.240525845686594,,,
+3_minigpt,minigpt_v3,"VOCAB_SIZE=16000, CONTEXT_LEN=64, N_LAYERS=8, MAX_ITERS=8000",5703552.0,5.313599109649658,1.450551755324878,7999.0,10.419332615534465,,,
+3_minigpt,minigpt_v4,"VOCAB_SIZE=16000, CONTEXT_LEN=128, N_LAYERS=4, MAX_ITERS=8000",4920192.0,5.331580638885498,1.4554605070500704,7999.0,13.624455138047535,,,
+3_minigpt,minigpt_v5,"VOCAB_SIZE=16000, CONTEXT_LEN=64, N_LAYERS=4, MAX_ITERS=20000",4912000.0,5.036943435668945,1.375027921999829,19750.0,17.540642484029135,,,
+5_sentiment,tabularisai/multilingual-sentiment-analysis,argmax (базове),135328517.0,,,,,0.85,0.8235294117647058,0.005738818645477295
+5_sentiment,cardiffnlp/twitter-xlm-roberta-base-sentiment,argmax (базове),278045955.0,,,,,0.85,0.8571428571428571,0.014956533908843994
+5_sentiment,lxyuan/distilbert-base-multilingual-cased-sentiments-student,argmax (базове),135326979.0,,,,,0.65,0.5333333333333333,0.005798399448394775
+5_sentiment,dmytrobaida/autotrain-ukrainian-telegram-sentiment-analysis-70044138081,argmax (базове),66955010.0,,,,,0.55,0.6896551724137931,0.006411433219909668
+5_sentiment,cardiffnlp/twitter-xlm-roberta-base-sentiment,argmax по всіх мітках (базове),,,,,,0.85,0.8571428571428571,
+5_sentiment,cardiffnlp/twitter-xlm-roberta-base-sentiment,ignore_neutral: P(pos) vs P(neg),,,,,,0.9,0.9090909090909091,
+5_sentiment,cardiffnlp/twitter-xlm-roberta-base-sentiment,поріг: P(pos) − P(neg) > -0.3,,,,,,0.9,0.9090909090909091,
+5_sentiment,cardiffnlp/twitter-xlm-roberta-base-sentiment,поріг: P(pos) − P(neg) > -0.1,,,,,,0.9,0.9090909090909091,
+5_sentiment,cardiffnlp/twitter-xlm-roberta-base-sentiment,поріг: P(pos) − P(neg) > +0.1,,,,,,0.9,0.9090909090909091,
+5_sentiment,cardiffnlp/twitter-xlm-roberta-base-sentiment,поріг: P(pos) − P(neg) > +0.3,,,,,,0.9,0.9090909090909091,
+5_sentiment,cardiffnlp/twitter-xlm-roberta-base-sentiment,нижній регістр + argmax,,,,,,0.9,0.9090909090909091,
+5_sentiment,cardiffnlp/twitter-xlm-roberta-base-sentiment,нижній регістр + ignore_neutral,,,,,,0.9,0.9090909090909091,
